@@ -1,0 +1,3 @@
+- [Qingping Private MQTT Protocols](https://developer.qingping.co/private/communication-protocols/public-mqtt-json)
+- [InfluxDB Documentation](https://docs.influxdata.com/)
+- [Mosquitto MQTT Broker](https://mosquitto.org/)
