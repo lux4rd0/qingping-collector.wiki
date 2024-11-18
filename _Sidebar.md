@@ -3,5 +3,5 @@
 - [How It Works](how-it-works)
 - [Configuration](configuration)
 - [Deployment](deployment)
-- [Setting Up Devices](setup-devices)
+- [Setting Up Devices](setting-up-devices)
 - [Additional Resources](additional-resources)
