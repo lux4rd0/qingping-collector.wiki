@@ -1,0 +1,18 @@
+- Collects data from Qingping sensors via MQTT
+- Supports sensor data collection:
+  - Temperature
+  - Humidity
+  - CO2 levels
+  - PM2.5 and PM10 particulate matter
+  - Battery level
+- Collects diagnostic data:
+  - WiFi signal strength
+  - WiFi channel
+  - WiFi access point details
+  - Software and hardware versions
+  - Timezone settings
+- Robust error handling and reconnection logic
+- Configurable logging levels
+- Supports MQTT v5 and TLS for secure connections
+- Stores data in InfluxDB for time-series analysis
+- Batched writes to improve performance
