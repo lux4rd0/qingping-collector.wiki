@@ -4,5 +4,4 @@
 - [Configuration](configuration)
 - [Deployment](deployment)
 - [Setting Up Devices](setup-devices)
-- [Monitoring & Maintenance](monitoring-maintenance)
 - [Additional Resources](additional-resources)
