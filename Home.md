@@ -2,6 +2,9 @@
 
 Welcome to the **Qingping MQTT to InfluxDB Collector** project! This tool allows you to collect, process, and analyze real-time environmental and diagnostic data from Qingping devices. By leveraging the power of **MQTT** for data transmission and **InfluxDB** for time-series storage, this solution provides a robust and scalable setup for monitoring environmental conditions.
 
+![](https://labs.lux4rd0.com/wp-content/uploads/2024/11/qingping_air_quality_overview.png)
+
+
 ---
 
 ## **Key Features**
