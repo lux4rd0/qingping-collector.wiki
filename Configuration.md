@@ -1,4 +1,4 @@
-# Configuration Parameters********
+# Configuration Parameters
 
 Parameter | Description | Default | Required | Example
 -- | -- | -- | -- | --
