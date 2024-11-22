@@ -24,11 +24,11 @@ The **Qingping Air Monitor Lite MQTT to InfluxDB Collector** is designed to run 
 ```yaml
 name: qingping-collector
 services:
-  qingping_collector:
+  qingping-collector:
     command:
       - python
       - main.py
-    container_name: qingping_collector
+    container_name: qingping-collector
     environment:
       # InfluxDB Configuration
       INFLUXDB_BUCKET: qingping
@@ -79,7 +79,7 @@ docker-compose up -d
 This will start the collector in detached mode. Logs can be monitored using `docker logs`:
 
 ```bash
-docker logs -f qingping_collector
+docker logs -f qingping-collector
 ```
 
 ---
@@ -109,11 +109,11 @@ docker logs -f qingping_collector
    ```bash
    docker ps
    ```
-   Confirm that the `qingping_collector` container is running.
+   Confirm that the `qingping-collector` container is running.
 
 2. **Monitor Logs**
    ```bash
-   docker logs -f qingping_collector
+   docker logs -f qingping-collector
    ```
 
 3. **Verify Data in InfluxDB**  
