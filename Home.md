@@ -1,69 +1,77 @@
 # Qingping Air Monitor Lite MQTT to InfluxDB Collector
 
-Welcome to the **Qingping Air Monitor Lite MQTT to InfluxDB Collector** project! This tool allows you to collect, process, and analyze real-time environmental and diagnostic data from Qingping Air Monitor Lite. By leveraging the power of **MQTT** for data transmission and **InfluxDB** for time-series storage, this solution provides a robust and scalable setup for monitoring environmental conditions.
+Welcome to the **Qingping Air Monitor Lite MQTT to InfluxDB Collector** project! This tool enables you to seamlessly collect, process, and analyze real-time environmental and diagnostic data from Qingping Air Monitor Lite devices. By utilizing **MQTT** for data streaming and **InfluxDB** for time-series storage, this collector provides a scalable and reliable solution for environmental monitoring.
 
 ![](https://labs.lux4rd0.com/wp-content/uploads/2024/11/qingping_air_quality_overview.png)
-
 
 ---
 
 ## **Key Features**
 
 - **Real-Time Data Collection**  
-  Collects sensor data such as temperature, humidity, CO2 levels, PM2.5/PM10, and battery status.
-  
-- **Device Diagnostics**  
-  Collects diagnostic data, including WiFi signal strength, channel, AP details, and device versioning.
+  Automatically collects sensor data, including temperature, humidity, CO2 levels, PM2.5/PM10 particulate matter, and battery status.
 
-- **Seamless Integration**  
-  Works with any **MQTT broker** and **InfluxDB** instance for secure and efficient data handling.
+- **Device Diagnostics**  
+  Retrieves diagnostic information, such as WiFi signal strength, channel, AP details, and firmware versions.
+
+- **Dynamic Device Management**  
+  Automatically registers new devices as they send messages and sets reporting intervals dynamically.
+
+- **Secure and Configurable**  
+  Supports **MQTT v5**, **TLS encryption**, and environment-based configuration for flexible and secure operation.
 
 - **Error Handling & Recovery**  
-  Built-in reconnection logic and robust error handling to ensure continuous operation.
+  Includes robust error handling and reconnection logic to ensure uninterrupted data collection.
 
-- **Secure & Configurable**  
-  Supports **MQTT v5**, **TLS encryption**, and customizable logging levels.
+- **Performance Optimization**  
+  Batched writes to InfluxDB to reduce overhead and improve storage efficiency.
 
-- **Performance Optimizations**  
-  Batched writes to InfluxDB, reducing overhead and ensuring efficient data storage.
+- **Customizable Timestamps**  
+  Optionally, use the current system time instead of payload timestamps for flexibility in data management.
 
 ---
 
 ## **How It Works**
 
 1. **Connects to MQTT Broker**  
-   Subscribes to Qingping data streams via the `qingping/#` topic.
+   Subscribes to Qingping device topics (`qingping/#`) via a configured MQTT broker.
 
-2. **Processes Data**  
-   Handles two types of messages:
-   - **Sensor Data (Type 17)**: Environmental metrics.
-   - **Diagnostic Data (Type 13)**: Device and network diagnostics.
+2. **Processes Messages**  
+   - **Type 17 (Sensor Data)**: Environmental metrics like temperature and CO2 levels.
+   - **Type 13 (Diagnostic Data)**: Diagnostic details such as WiFi and device versioning.
 
-3. **Stores Data in InfluxDB**  
-   Writes structured data points to InfluxDB with relevant tags and fields for easy querying and visualization.
+3. **Writes Data to InfluxDB**  
+   Converts incoming data into structured points with tags and fields, storing it efficiently for querying and visualization.
+
+4. **Manages Device Intervals**  
+   Automatically updates device reporting and collection intervals based on configuration, ensuring optimal data frequency.
 
 ---
 
 ## **Why Use This Collector?**
 
-- **Scalability**: Collect data from multiple Qingping devices simultaneously.
-- **Flexibility**: Works with any MQTT-compatible device and broker setup.
-- **Actionable Insights**: Store and analyze time-series data using powerful tools like Grafana for visualization.
-- **Enhanced Privacy**: Use your **local MQTT broker** to keep data within your network.
+- **Scalable Monitoring**: Manage and collect data from multiple Qingping devices simultaneously.
+- **Flexible Integration**: Compatible with any MQTT broker and InfluxDB instance.
+- **Actionable Insights**: Integrates seamlessly with visualization tools like Grafana for monitoring trends and generating alerts.
+- **Data Privacy**: Use your local MQTT broker to retain control over your data.
 
 ---
 
 ## **Get Started**
 
 ### 1. [Configure Your Qingping Devices](setup-devices)  
-Redirect your Qingping devices to your local MQTT broker for full control over data streaming.
+Set your Qingping devices to report data to your local MQTT broker.
 
 ### 2. [Deploy with Docker](deployment)  
-Set up the collector using Docker Compose for a fast and reliable deployment.
+Use the provided Docker Compose setup to deploy the collector quickly and efficiently.
+
+### 3. [Customize Settings](configuration)  
+Adjust collection intervals, logging levels, and MQTT/InfluxDB parameters to fit your use case.
 
 ---
 
 ## **Useful Links**
 
 - [Configuration Parameters](configuration)  
-- [Additional Resources](additional-resources)  
+- [Setup Instructions](setup-devices)  
+- [Additional Resources](additional-resources)
