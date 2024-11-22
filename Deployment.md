@@ -134,4 +134,3 @@ docker logs -f qingping_collector
 
 ---
 
-Deploying the collector with Docker ensures a reliable, consistent runtime environment. For more advanced configurations or debugging tips, refer to the project's [[documentation](https://chatgpt.com/c/documentation-link)](documentation-link).
